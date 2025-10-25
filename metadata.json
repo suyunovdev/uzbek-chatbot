@@ -1,0 +1,5 @@
+{
+  "name": "Uzbek AI Chat",
+  "description": "A friendly AI chatbot that communicates exclusively in the Uzbek language, powered by Google's Gemini API. Start a conversation and explore its capabilities in Uzbek.",
+  "requestFramePermissions": []
+}
